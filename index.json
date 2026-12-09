@@ -1,0 +1,78 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "TN",
+  "name": "Tunisia"
+ },
+ "at": "2026-12-09T19:39:03Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 59381,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 11314,
+   "bytes": 899722,
+   "south": 30.2355,
+   "north": 33.9619
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 8713,
+   "bytes": 899734,
+   "south": 33.9618,
+   "north": 35.1831
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 10411,
+   "bytes": 899725,
+   "south": 35.1837,
+   "north": 36.3777
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 10426,
+   "bytes": 899758,
+   "south": 36.3777,
+   "north": 36.7684
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 10284,
+   "bytes": 899770,
+   "south": 36.7683,
+   "north": 36.8488
+  },
+  {
+   "file": "places/part-0006.json",
+   "count": 8233,
+   "bytes": 693247,
+   "south": 36.8487,
+   "north": 44.4072
+  }
+ ],
+ "bytes": 5191956,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 1993,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 1993,
+    "bytes": 196861,
+    "south": 30.2492,
+    "north": 37.5834
+   }
+  ],
+  "bytes": 196861
+ },
+ "repository": "civic-perks-osm-tn",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 0
+}
