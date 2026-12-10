@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.31,"west":10.65,"north":35.32,"east":10.66},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/173655557",35.31037,10.65175,"","amenity/parking"],["way/173655488",35.31038,10.65192,"Protection Civile","amenity/fire_station"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":33.89,"west":10.08,"north":33.9,"east":10.09},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10648288513",33.89449,10.08878,"Q","tourism/guest_house"],["way/403031271",33.89755,10.08189,"","amenity/place_of_worship"]]}

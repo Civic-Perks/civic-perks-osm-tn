@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.64,"west":9.56,"north":35.65,"east":9.57},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9828660937",35.64721,9.56876,"","amenity/school"],["node/10295360744",35.64773,9.56951,"El Awadid","highway/bus_stop"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.79,"west":11.04,"north":35.8,"east":11.05},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8480257550",35.79528,11.04325,"Big Kuriat","amenity/ferry_terminal"],["way/912882426",35.79528,11.04325,"","man_made/pier"]]}
