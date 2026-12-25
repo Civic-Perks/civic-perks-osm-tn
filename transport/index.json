@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "TN",
+  "name": "Tunisia"
+ },
+ "at": "2026-12-25T14:32:02Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 4571,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 4571,
+   "bytes": 536584,
+   "south": 32.0111,
+   "north": 44.4072
+  }
+ ],
+ "bytes": 536584,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 52,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 52,
+    "bytes": 21736
+   }
+  ],
+  "bytes": 21736,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

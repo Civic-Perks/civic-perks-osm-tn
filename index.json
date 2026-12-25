@@ -4,75 +4,84 @@
   "iso": "TN",
   "name": "Tunisia"
  },
- "at": "2026-12-09T19:39:03Z",
+ "at": "2026-12-25T14:32:02Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 59381,
+ "count": 60055,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 11314,
-   "bytes": 899722,
+   "count": 11300,
+   "bytes": 899756,
    "south": 30.2355,
-   "north": 33.9619
+   "north": 33.9604
   },
   {
    "file": "places/part-0002.json",
-   "count": 8713,
-   "bytes": 899734,
-   "south": 33.9618,
-   "north": 35.1831
+   "count": 8745,
+   "bytes": 899751,
+   "south": 33.9604,
+   "north": 35.1651
   },
   {
    "file": "places/part-0003.json",
-   "count": 10411,
-   "bytes": 899725,
-   "south": 35.1837,
-   "north": 36.3777
+   "count": 10403,
+   "bytes": 899748,
+   "south": 35.165,
+   "north": 36.3245
   },
   {
    "file": "places/part-0004.json",
-   "count": 10426,
-   "bytes": 899758,
-   "south": 36.3777,
-   "north": 36.7684
+   "count": 10466,
+   "bytes": 899725,
+   "south": 36.3246,
+   "north": 36.7622
   },
   {
    "file": "places/part-0005.json",
-   "count": 10284,
-   "bytes": 899770,
-   "south": 36.7683,
-   "north": 36.8488
+   "count": 10308,
+   "bytes": 899759,
+   "south": 36.7621,
+   "north": 36.846
   },
   {
    "file": "places/part-0006.json",
-   "count": 8233,
-   "bytes": 693247,
-   "south": 36.8487,
+   "count": 8833,
+   "bytes": 743937,
+   "south": 36.8459,
    "north": 44.4072
   }
  ],
- "bytes": 5191956,
+ "bytes": 5242676,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
   "row": "[id, lat, lon, name, kind]",
   "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
-  "count": 1993,
+  "count": 1995,
   "parts": [
    {
     "file": "cities/part-0001.json",
-    "count": 1993,
-    "bytes": 196861,
+    "count": 1995,
+    "bytes": 196979,
     "south": 30.2492,
     "north": 37.5834
    }
   ],
-  "bytes": 196861
+  "bytes": 196979
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-25T14:32:02Z",
+  "count": 4571,
+  "routes": 52,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-tn",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 8037
+ "cells": 8052
 }

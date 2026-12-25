@@ -4,8 +4,9 @@ The named places and the cities of **Tunisia** (TN), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 59,381 places in 6 part(s) of this repository
-- 1,993 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 60,055 places in 6 part(s) of this repository
+- 1,995 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 4,571 transport stops and 52 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **23 cities**, **152 towns** and 1,818 smaller settlements, 1,993 rows in all:
+The cities and towns this repository names — **23 cities**, **152 towns** and 1,820 smaller settlements, 1,995 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
